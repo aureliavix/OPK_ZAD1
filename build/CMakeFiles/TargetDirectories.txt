@@ -1,0 +1,13 @@
+/home/aurelia/Documents/OPK_ZAD/build/CMakeFiles/zadanie_1.dir
+/home/aurelia/Documents/OPK_ZAD/build/CMakeFiles/zadanie_1_robot.dir
+/home/aurelia/Documents/OPK_ZAD/build/CMakeFiles/test.dir
+/home/aurelia/Documents/OPK_ZAD/build/CMakeFiles/edit_cache.dir
+/home/aurelia/Documents/OPK_ZAD/build/CMakeFiles/rebuild_cache.dir
+/home/aurelia/Documents/OPK_ZAD/build/src/CMakeFiles/src_lib.dir
+/home/aurelia/Documents/OPK_ZAD/build/src/CMakeFiles/test.dir
+/home/aurelia/Documents/OPK_ZAD/build/src/CMakeFiles/edit_cache.dir
+/home/aurelia/Documents/OPK_ZAD/build/src/CMakeFiles/rebuild_cache.dir
+/home/aurelia/Documents/OPK_ZAD/build/testiky/CMakeFiles/unit_tests.dir
+/home/aurelia/Documents/OPK_ZAD/build/testiky/CMakeFiles/test.dir
+/home/aurelia/Documents/OPK_ZAD/build/testiky/CMakeFiles/edit_cache.dir
+/home/aurelia/Documents/OPK_ZAD/build/testiky/CMakeFiles/rebuild_cache.dir

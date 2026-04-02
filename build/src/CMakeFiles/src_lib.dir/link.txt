@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsrc_lib.a CMakeFiles/src_lib.dir/Canvas.cpp.o CMakeFiles/src_lib.dir/Environment.cpp.o CMakeFiles/src_lib.dir/Lidar.cpp.o CMakeFiles/src_lib.dir/Robot.cpp.o
+/usr/bin/ranlib libsrc_lib.a

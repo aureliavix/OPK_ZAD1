@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/zadanie_1.dir/main.cpp.o -c /home/aurelia/Documents/OPK_ZAD/main.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/main.cpp",
+  "output": "CMakeFiles/zadanie_1.dir/main.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/zadanie_1_robot.dir/main_robot.cpp.o -c /home/aurelia/Documents/OPK_ZAD/main_robot.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/main_robot.cpp",
+  "output": "CMakeFiles/zadanie_1_robot.dir/main_robot.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/src",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/src_lib.dir/Canvas.cpp.o -c /home/aurelia/Documents/OPK_ZAD/src/Canvas.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/src/Canvas.cpp",
+  "output": "src/CMakeFiles/src_lib.dir/Canvas.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/src",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/src_lib.dir/Environment.cpp.o -c /home/aurelia/Documents/OPK_ZAD/src/Environment.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/src/Environment.cpp",
+  "output": "src/CMakeFiles/src_lib.dir/Environment.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/src",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/src_lib.dir/Lidar.cpp.o -c /home/aurelia/Documents/OPK_ZAD/src/Lidar.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/src/Lidar.cpp",
+  "output": "src/CMakeFiles/src_lib.dir/Lidar.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/src",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -o CMakeFiles/src_lib.dir/Robot.cpp.o -c /home/aurelia/Documents/OPK_ZAD/src/Robot.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/src/Robot.cpp",
+  "output": "src/CMakeFiles/src_lib.dir/Robot.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/testiky",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -Wall -Wextra -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/unit_tests.dir/LidarTestik.cpp.o -c /home/aurelia/Documents/OPK_ZAD/testiky/LidarTestik.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/testiky/LidarTestik.cpp",
+  "output": "testiky/CMakeFiles/unit_tests.dir/LidarTestik.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/testiky",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -Wall -Wextra -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/unit_tests.dir/EnviromentTestik.cpp.o -c /home/aurelia/Documents/OPK_ZAD/testiky/EnviromentTestik.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/testiky/EnviromentTestik.cpp",
+  "output": "testiky/CMakeFiles/unit_tests.dir/EnviromentTestik.cpp.o"
+},
+{
+  "directory": "/home/aurelia/Documents/OPK_ZAD/build/testiky",
+  "command": "/usr/bin/g++  -I/home/aurelia/Documents/OPK_ZAD/include/header-files -isystem /usr/include/opencv4 -g -std=gnu++20 -Wall -Wextra -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/unit_tests.dir/RobotTestik.cpp.o -c /home/aurelia/Documents/OPK_ZAD/testiky/RobotTestik.cpp",
+  "file": "/home/aurelia/Documents/OPK_ZAD/testiky/RobotTestik.cpp",
+  "output": "testiky/CMakeFiles/unit_tests.dir/RobotTestik.cpp.o"
+}
+]
